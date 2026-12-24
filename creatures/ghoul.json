@@ -1,0 +1,111 @@
+{
+  "id": "ghoul",
+  "name": "Gul",
+  "size": [
+    "Mediano"
+  ],
+  "subtitle": "Muerto viviente Mediano · Caótico malvado",
+  "fixed": true,
+  "metrics": [
+    {
+      "label": "CA",
+      "formula": {
+        "base": 12
+      }
+    },
+    {
+      "label": "PG",
+      "formula": {
+        "base": 22
+      },
+      "note": "5d8"
+    },
+    {
+      "label": "Iniciativa",
+      "formula": {
+        "base": 2
+      },
+      "signed": true,
+      "note": "Pasiva 12"
+    }
+  ],
+  "speed": "30 pies",
+  "abilities": [
+    [
+      "FUE",
+      13,
+      1,
+      1
+    ],
+    [
+      "DES",
+      15,
+      2,
+      2
+    ],
+    [
+      "CON",
+      10,
+      0,
+      0
+    ],
+    [
+      "INT",
+      7,
+      -2,
+      -2
+    ],
+    [
+      "SAB",
+      10,
+      0,
+      0
+    ],
+    [
+      "CAR",
+      6,
+      -2,
+      -2
+    ]
+  ],
+  "details": [
+    [
+      "Inmunidades",
+      "Veneno; Cansancio, Envenenado, Hechizado"
+    ],
+    [
+      "Sentidos",
+      "Visión en la oscuridad 60 pies; Percepción pasiva 10"
+    ],
+    [
+      "Idiomas",
+      "Común"
+    ],
+    [
+      "VD",
+      "1 (200 PX); BC +2"
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Ataque múltiple",
+          "text": "Realiza dos ataques de Mordisco."
+        },
+        {
+          "name": "Garra",
+          "text": "Ataque cuerpo a cuerpo +4, alcance 5 pies. Impacto: 4 (1d4 + 2) cortante. Si el objetivo es una criatura que no sea elfo ni muerto viviente, salvación de Constitución CD 10; si falla, queda Paralizado hasta el final de su siguiente turno."
+        },
+        {
+          "name": "Mordisco",
+          "text": "Ataque cuerpo a cuerpo +4, alcance 5 pies. Impacto: 5 (1d6 + 2) perforante más 3 (1d6) necrótico."
+        }
+      ]
+    }
+  ],
+  "variables": {},
+  "source": "SRD 5.2.1, p. 336",
+  "sourceUrl": "https://media.dndbeyond.com/compendium-images/srd/5.2/SP_SRD_CC_v5.2.1.pdf"
+}
