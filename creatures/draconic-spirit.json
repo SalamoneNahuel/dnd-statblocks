@@ -1,0 +1,132 @@
+{
+  "name": "Espíritu dracónico",
+  "subtitle": "Dragón Grande, neutral",
+  "minLevel": 5,
+  "maxLevel": 9,
+  "metrics": [
+    {
+      "label": "Clase de Armadura",
+      "formula": {
+        "base": 14,
+        "perLevel": 1,
+        "fromLevel": 0,
+        "divisor": 1
+      }
+    },
+    {
+      "label": "Puntos de Golpe",
+      "formula": {
+        "base": 50,
+        "perLevel": 10,
+        "fromLevel": 5,
+        "divisor": 1
+      }
+    }
+  ],
+  "speed": "30 pies; vuelo 60 pies; nado 30 pies.",
+  "abilities": [
+    [
+      "FUE",
+      19,
+      4,
+      4
+    ],
+    [
+      "DES",
+      14,
+      2,
+      2
+    ],
+    [
+      "CON",
+      17,
+      3,
+      3
+    ],
+    [
+      "INT",
+      10,
+      0,
+      0
+    ],
+    [
+      "SAB",
+      14,
+      2,
+      2
+    ],
+    [
+      "CAR",
+      14,
+      2,
+      2
+    ]
+  ],
+  "details": [
+    [
+      "Resistencias",
+      "Ácido, frío, fuego, relámpago, veneno."
+    ],
+    [
+      "Inmunidades",
+      "Asustado, Envenenado, Hechizado."
+    ],
+    [
+      "Sentidos",
+      "Visión ciega 30 pies, visión en la oscuridad 60 pies; Percepción pasiva 12."
+    ],
+    [
+      "Idiomas",
+      "Dracónico; comprende tus idiomas."
+    ],
+    [
+      "VD",
+      "Ninguno (0 PX; bonificador de competencia igual al tuyo)."
+    ]
+  ],
+  "variables": {
+    "att": {
+      "base": 0,
+      "perLevel": 1,
+      "fromLevel": 0,
+      "divisor": 2,
+      "round": "floor"
+    },
+    "dmg": {
+      "base": 4,
+      "perLevel": 1,
+      "fromLevel": 0,
+      "divisor": 1
+    }
+  },
+  "sections": [
+    {
+      "title": "Rasgos",
+      "items": [
+        {
+          "name": "Resistencias compartidas",
+          "text": "Al invocarlo, eliges una de sus resistencias y la obtienes mientras dure el conjuro."
+        }
+      ]
+    },
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Ataque múltiple",
+          "text": "Realiza {{att}} ataques de Desgarro y utiliza su Aliento."
+        },
+        {
+          "name": "Desgarro",
+          "text": "Ataque cuerpo a cuerpo con tu bonificador de ataque de conjuro, alcance 10 pies. Impacto: 1d6 + {{dmg}} de daño perforante."
+        },
+        {
+          "name": "Aliento",
+          "text": "Cada criatura en un cono de 30 pies realiza una salvación de Destreza contra tu CD de salvación de conjuros. Recibe 2d6 de un tipo de daño al que el espíritu sea resistente (elegido al lanzar el conjuro), o la mitad si supera la salvación."
+        }
+      ]
+    }
+  ],
+  "source": "SRD 5.2.1 (2024)",
+  "sourceUrl": "https://www.dndbeyond.com/srd"
+}
