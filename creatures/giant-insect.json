@@ -1,0 +1,130 @@
+{
+  "name": "Insecto gigante",
+  "subtitle": "Bestia Grande, sin alineamiento",
+  "minLevel": 4,
+  "maxLevel": 9,
+  "metrics": [
+    {
+      "label": "Clase de Armadura",
+      "formula": {
+        "base": 11,
+        "perLevel": 1,
+        "fromLevel": 0
+      }
+    },
+    {
+      "label": "Puntos de Golpe",
+      "formula": {
+        "base": 30,
+        "perLevel": 10,
+        "fromLevel": 4
+      }
+    }
+  ],
+  "speed": "40 pies; trepar 40 pies; volar 40 pies (solo avispa).",
+  "abilities": [
+    [
+      "FUE",
+      17,
+      3,
+      3
+    ],
+    [
+      "DES",
+      13,
+      1,
+      1
+    ],
+    [
+      "CON",
+      15,
+      2,
+      2
+    ],
+    [
+      "INT",
+      4,
+      -3,
+      -3
+    ],
+    [
+      "SAB",
+      14,
+      2,
+      2
+    ],
+    [
+      "CAR",
+      3,
+      -4,
+      -4
+    ]
+  ],
+  "details": [
+    [
+      "Sentidos",
+      "Visión en la oscuridad 60 pies; Percepción pasiva 12."
+    ],
+    [
+      "Idiomas",
+      "Comprende tus idiomas."
+    ],
+    [
+      "VD",
+      "Ninguno (0 PX; bonificador de competencia igual al tuyo)."
+    ]
+  ],
+  "variables": {
+    "attacks": {
+      "base": 0,
+      "perLevel": 1,
+      "fromLevel": 0,
+      "divisor": 2,
+      "round": "floor"
+    },
+    "damage": {
+      "base": 3,
+      "perLevel": 1,
+      "fromLevel": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Rasgos",
+      "items": [
+        {
+          "name": "Trepar cual arácnido",
+          "text": "Trepa por superficies difíciles y techos sin realizar pruebas de característica."
+        }
+      ]
+    },
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Ataque múltiple",
+          "text": "Realiza {{attacks}} ataques."
+        },
+        {
+          "name": "Picadura venenosa",
+          "text": "Ataque cuerpo a cuerpo con tu bonificador de ataque de conjuro, alcance de 10 pies. Impacto: 1d6 + {{damage}} de daño perforante y 1d4 de daño de veneno."
+        },
+        {
+          "name": "Telaraña (solo araña)",
+          "text": "Ataque a distancia con tu bonificador de ataque de conjuro, alcance de 60 pies. Impacto: 1d10 + {{damage}} de daño contundente y la velocidad del objetivo se reduce a 0 hasta el comienzo del siguiente turno del insecto."
+        }
+      ]
+    },
+    {
+      "title": "Acciones adicionales",
+      "items": [
+        {
+          "name": "Saliva venenosa (solo ciempiés)",
+          "text": "Una criatura que el insecto pueda ver a 10 pies o menos realiza una salvación de Constitución contra tu CD de salvación de conjuros. Si falla, queda Envenenado hasta el comienzo del siguiente turno del insecto."
+        }
+      ]
+    }
+  ],
+  "source": "SRD 5.2.1 (2024)",
+  "sourceUrl": "https://www.dndbeyond.com/srd"
+}
