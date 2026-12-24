@@ -1,0 +1,116 @@
+{
+  "id": "mummy",
+  "name": "Momia",
+  "size": [
+    "Mediano",
+    "Pequeño"
+  ],
+  "subtitle": "Muerto viviente Mediano o Pequeño · Legal malvado",
+  "fixed": true,
+  "metrics": [
+    {
+      "label": "CA",
+      "formula": {
+        "base": 11
+      }
+    },
+    {
+      "label": "PG",
+      "formula": {
+        "base": 58
+      },
+      "note": "9d8 + 18"
+    },
+    {
+      "label": "Iniciativa",
+      "formula": {
+        "base": -1
+      },
+      "signed": true,
+      "note": "Pasiva 9"
+    }
+  ],
+  "speed": "20 pies",
+  "abilities": [
+    [
+      "FUE",
+      16,
+      3,
+      3
+    ],
+    [
+      "DES",
+      8,
+      -1,
+      -1
+    ],
+    [
+      "CON",
+      15,
+      2,
+      2
+    ],
+    [
+      "INT",
+      6,
+      -2,
+      -2
+    ],
+    [
+      "SAB",
+      12,
+      1,
+      3
+    ],
+    [
+      "CAR",
+      12,
+      1,
+      1
+    ]
+  ],
+  "details": [
+    [
+      "Vulnerabilidades",
+      "Fuego"
+    ],
+    [
+      "Inmunidades",
+      "Necrótico, veneno; Asustado, Cansancio, Envenenado, Hechizado, Paralizado"
+    ],
+    [
+      "Sentidos",
+      "Visión en la oscuridad 60 pies; Percepción pasiva 11"
+    ],
+    [
+      "Idiomas",
+      "Común y otros dos idiomas"
+    ],
+    [
+      "VD",
+      "3 (700 PX); BC +2"
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Ataque múltiple",
+          "text": "Realiza dos ataques de Puño putrefacto y usa Mirada espantosa."
+        },
+        {
+          "name": "Puño putrefacto",
+          "text": "Ataque cuerpo a cuerpo +5, alcance 5 pies. Impacto: 8 (1d10 + 3) contundente más 10 (3d6) necrótico. Una criatura alcanzada queda maldita: no recupera PG ni restaura sus PG máximos con un descanso largo, y pierde 10 (3d6) PG máximos cada 24 horas. Si este ataque deja a una criatura en 0 PG, muere y se desintegra en polvo."
+        },
+        {
+          "name": "Mirada espantosa",
+          "text": "Una criatura visible a 60 pies o menos realiza una salvación de Sabiduría CD 11. Si falla, queda Asustado hasta finalizar el siguiente turno de la momia. Si supera la salvación, es inmune a la mirada de esa momia durante 24 horas."
+        }
+      ]
+    }
+  ],
+  "variables": {},
+  "source": "SRD 5.2.1, p. 351–352",
+  "sourceUrl": "https://media.dndbeyond.com/compendium-images/srd/5.2/SP_SRD_CC_v5.2.1.pdf"
+}
