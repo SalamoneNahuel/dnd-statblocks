@@ -1,0 +1,136 @@
+{
+  "id": "wight",
+  "name": "Tumulario",
+  "size": [
+    "Mediano"
+  ],
+  "subtitle": "Muerto viviente Mediano · Neutral malvado",
+  "fixed": true,
+  "metrics": [
+    {
+      "label": "CA",
+      "formula": {
+        "base": 14
+      }
+    },
+    {
+      "label": "PG",
+      "formula": {
+        "base": 82
+      },
+      "note": "11d8 + 33"
+    },
+    {
+      "label": "Iniciativa",
+      "formula": {
+        "base": 4
+      },
+      "signed": true,
+      "note": "Pasiva 14"
+    }
+  ],
+  "speed": "30 pies",
+  "abilities": [
+    [
+      "FUE",
+      15,
+      2,
+      2
+    ],
+    [
+      "DES",
+      14,
+      2,
+      2
+    ],
+    [
+      "CON",
+      16,
+      3,
+      3
+    ],
+    [
+      "INT",
+      10,
+      0,
+      0
+    ],
+    [
+      "SAB",
+      13,
+      1,
+      1
+    ],
+    [
+      "CAR",
+      15,
+      2,
+      2
+    ]
+  ],
+  "details": [
+    [
+      "Habilidades",
+      "Percepción +3, Sigilo +4"
+    ],
+    [
+      "Resistencias",
+      "Necrótico"
+    ],
+    [
+      "Inmunidades",
+      "Veneno; Cansancio, Envenenado"
+    ],
+    [
+      "Equipo",
+      "Armadura de cuero tachonado"
+    ],
+    [
+      "Sentidos",
+      "Visión en la oscuridad 60 pies; Percepción pasiva 13"
+    ],
+    [
+      "Idiomas",
+      "Común y otro idioma"
+    ],
+    [
+      "VD",
+      "3 (700 PX); BC +2"
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Rasgos",
+      "items": [
+        {
+          "name": "Sensibilidad a la luz solar",
+          "text": "Tiene Desventaja en pruebas de característica y ataques bajo luz solar."
+        }
+      ]
+    },
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Ataque múltiple",
+          "text": "Realiza dos ataques de Espada necrótica o Arco necrótico en cualquier combinación. Puede sustituir uno por Consumir vida."
+        },
+        {
+          "name": "Espada necrótica",
+          "text": "Ataque cuerpo a cuerpo +4, alcance 5 pies. Impacto: 6 (1d8 + 2) cortante más 4 (1d8) necrótico."
+        },
+        {
+          "name": "Arco necrótico",
+          "text": "Ataque a distancia +4, alcance 150/600 pies. Impacto: 6 (1d8 + 2) perforante más 4 (1d8) necrótico."
+        },
+        {
+          "name": "Consumir vida",
+          "text": "Una criatura a 5 pies o menos realiza una salvación de Constitución CD 13. Si falla, recibe 6 (1d8 + 2) necrótico y pierde esa misma cantidad de PG máximos. Un humanoide muerto por esta acción se alza 24 horas después como zombi bajo control del tumulario, salvo que reviva o su cuerpo sea destruido. Máximo de doce zombis controlados simultáneamente."
+        }
+      ]
+    }
+  ],
+  "variables": {},
+  "source": "SRD 5.2.1, p. 372",
+  "sourceUrl": "https://media.dndbeyond.com/compendium-images/srd/5.2/SP_SRD_CC_v5.2.1.pdf"
+}
