@@ -1,0 +1,139 @@
+{
+  "name": "Corcel sobrenatural",
+  "subtitle": "Celestial, Feérico o Infernal Grande, neutral",
+  "minLevel": 2,
+  "maxLevel": 9,
+  "metrics": [
+    {
+      "label": "Clase de Armadura",
+      "formula": {
+        "base": 10,
+        "perLevel": 1,
+        "fromLevel": 0
+      }
+    },
+    {
+      "label": "Puntos de Golpe",
+      "formula": {
+        "base": 5,
+        "perLevel": 10,
+        "fromLevel": 0
+      }
+    }
+  ],
+  "speed": "60 pies; vuelo 60 pies si el espacio es de nivel 4 o superior.",
+  "abilities": [
+    [
+      "FUE",
+      18,
+      4,
+      4
+    ],
+    [
+      "DES",
+      12,
+      1,
+      1
+    ],
+    [
+      "CON",
+      14,
+      2,
+      2
+    ],
+    [
+      "INT",
+      6,
+      -2,
+      -2
+    ],
+    [
+      "SAB",
+      12,
+      1,
+      1
+    ],
+    [
+      "CAR",
+      8,
+      -1,
+      -1
+    ]
+  ],
+  "details": [
+    [
+      "Sentidos",
+      "Percepción pasiva 11."
+    ],
+    [
+      "Idiomas",
+      "Telepatía contigo hasta 1 milla."
+    ],
+    [
+      "Dados de golpe",
+      "Tantos d10 como el nivel del espacio."
+    ],
+    [
+      "VD",
+      "Ninguno (0 PX; bonificador de competencia igual al tuyo)."
+    ]
+  ],
+  "variables": {
+    "attacks": {
+      "base": 0,
+      "perLevel": 1,
+      "fromLevel": 0,
+      "divisor": 2,
+      "round": "floor"
+    },
+    "damage": {
+      "base": 0,
+      "perLevel": 1,
+      "fromLevel": 0
+    },
+    "level": {
+      "base": 0,
+      "perLevel": 1,
+      "fromLevel": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Rasgos",
+      "items": [
+        {
+          "name": "Vínculo vital",
+          "text": "Si recuperas PG mediante un conjuro de nivel 1 o superior a 5 pies o menos del corcel, este recupera la misma cantidad."
+        }
+      ]
+    },
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Embate sobrenatural",
+          "text": "Ataque cuerpo a cuerpo con tu bonificador de ataque de conjuro, alcance de 5 pies. Impacto: 1d8 + {{damage}} de daño radiante (celestial), psíquico (feérico) o necrótico (infernal)."
+        }
+      ]
+    },
+    {
+      "title": "Acciones adicionales",
+      "items": [
+        {
+          "name": "Toque curativo (celestial; 1/descanso largo)",
+          "text": "Una criatura a 5 pies o menos del corcel recupera 2d8 + {{level}} PG."
+        },
+        {
+          "name": "Paso feérico (feérico; 1/descanso largo)",
+          "text": "Se teletransporta con su jinete a un espacio desocupado que elijas a un máximo de 60 pies del corcel."
+        },
+        {
+          "name": "Mirada ominosa (infernal; 1/descanso largo)",
+          "text": "Una criatura visible a 60 pies o menos del corcel realiza una salvación de Sabiduría contra tu CD; si falla, queda Asustada hasta el final de tu siguiente turno."
+        }
+      ]
+    }
+  ],
+  "source": "SRD 5.2.1 (2024)",
+  "sourceUrl": "https://www.dndbeyond.com/srd"
+}
