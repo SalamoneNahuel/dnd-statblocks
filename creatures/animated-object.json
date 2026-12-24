@@ -1,0 +1,128 @@
+{
+  "name": "Objeto animado",
+  "subtitle": "Autómata Enorme o menor, sin alineamiento",
+  "minLevel": 5,
+  "maxLevel": 9,
+  "metrics": [
+    {
+      "label": "Clase de Armadura",
+      "formula": {
+        "base": 15,
+        "perLevel": 0,
+        "fromLevel": 0,
+        "divisor": 1
+      }
+    },
+    {
+      "label": "PG (Mediano o menor)",
+      "formula": {
+        "base": 10,
+        "perLevel": 0,
+        "fromLevel": 0,
+        "divisor": 1
+      }
+    },
+    {
+      "label": "PG (Grande)",
+      "formula": {
+        "base": 20,
+        "perLevel": 0,
+        "fromLevel": 0,
+        "divisor": 1
+      }
+    },
+    {
+      "label": "PG (Enorme)",
+      "formula": {
+        "base": 40,
+        "perLevel": 0,
+        "fromLevel": 0,
+        "divisor": 1
+      }
+    }
+  ],
+  "speed": "30 pies.",
+  "abilities": [
+    [
+      "FUE",
+      16,
+      3,
+      3
+    ],
+    [
+      "DES",
+      10,
+      0,
+      0
+    ],
+    [
+      "CON",
+      10,
+      0,
+      0
+    ],
+    [
+      "INT",
+      3,
+      -4,
+      -4
+    ],
+    [
+      "SAB",
+      3,
+      -4,
+      -4
+    ],
+    [
+      "CAR",
+      1,
+      -5,
+      -5
+    ]
+  ],
+  "details": [
+    [
+      "Inmunidades",
+      "Daño de veneno y psíquico; Agotamiento, Asustado, Envenenado, Hechizado y Paralizado."
+    ],
+    [
+      "Sentidos",
+      "Visión ciega 30 pies; Percepción pasiva 6."
+    ],
+    [
+      "Idiomas",
+      "Comprende tus idiomas."
+    ],
+    [
+      "VD",
+      "Ninguno (0 PX; bonificador de competencia igual al tuyo)."
+    ]
+  ],
+  "variables": {
+    "small": {
+      "base": 1,
+      "perLevel": 1,
+      "fromLevel": 5,
+      "divisor": 1
+    },
+    "big": {
+      "base": 2,
+      "perLevel": 1,
+      "fromLevel": 5,
+      "divisor": 1
+    }
+  },
+  "sections": [
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Golpe",
+          "text": "Ataque cuerpo a cuerpo con tu bonificador de ataque de conjuro, alcance 5 pies. Impacto: daño de fuerza según tamaño: {{small}}d4 + 3 (Mediano o menor); {{big}}d6 + 3 + tu modificador de aptitud mágica (Grande); {{big}}d12 + 3 + tu modificador de aptitud mágica (Enorme)."
+        }
+      ]
+    }
+  ],
+  "source": "SRD 5.2.1 (2024)",
+  "sourceUrl": "https://www.dndbeyond.com/srd"
+}
