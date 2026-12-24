@@ -1,0 +1,120 @@
+{
+  "id": "ghast",
+  "name": "Ghast",
+  "size": [
+    "Mediano"
+  ],
+  "subtitle": "Muerto viviente Mediano · Caótico malvado",
+  "fixed": true,
+  "metrics": [
+    {
+      "label": "CA",
+      "formula": {
+        "base": 13
+      }
+    },
+    {
+      "label": "PG",
+      "formula": {
+        "base": 36
+      },
+      "note": "8d8"
+    },
+    {
+      "label": "Iniciativa",
+      "formula": {
+        "base": 3
+      },
+      "signed": true,
+      "note": "Pasiva 13"
+    }
+  ],
+  "speed": "30 pies",
+  "abilities": [
+    [
+      "FUE",
+      16,
+      3,
+      3
+    ],
+    [
+      "DES",
+      17,
+      3,
+      3
+    ],
+    [
+      "CON",
+      10,
+      0,
+      0
+    ],
+    [
+      "INT",
+      11,
+      0,
+      0
+    ],
+    [
+      "SAB",
+      10,
+      0,
+      2
+    ],
+    [
+      "CAR",
+      8,
+      -1,
+      -1
+    ]
+  ],
+  "details": [
+    [
+      "Resistencias",
+      "Necrótico"
+    ],
+    [
+      "Inmunidades",
+      "Veneno; Cansancio, Envenenado, Hechizado"
+    ],
+    [
+      "Sentidos",
+      "Visión en la oscuridad 60 pies; Percepción pasiva 10"
+    ],
+    [
+      "Idiomas",
+      "Común"
+    ],
+    [
+      "VD",
+      "2 (450 PX); BC +2"
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Rasgos",
+      "items": [
+        {
+          "name": "Hedor",
+          "text": "Cualquier criatura que inicie su turno en una emanación de 5 pies del ghast realiza una salvación de Constitución CD 10. Si falla, queda Envenenado hasta el inicio de su siguiente turno. Si supera la salvación, es inmune al hedor de ese ghast durante 24 horas."
+        }
+      ]
+    },
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Garra",
+          "text": "Ataque cuerpo a cuerpo +5, alcance 5 pies. Impacto: 10 (2d6 + 3) cortante. Si el objetivo es una criatura que no sea muerto viviente, salvación de Constitución CD 10; si falla, queda Paralizado hasta el final de su siguiente turno."
+        },
+        {
+          "name": "Mordisco",
+          "text": "Ataque cuerpo a cuerpo +5, alcance 5 pies. Impacto: 7 (1d8 + 3) perforante más 9 (2d8) necrótico."
+        }
+      ]
+    }
+  ],
+  "variables": {},
+  "source": "SRD 5.2.1, p. 327",
+  "sourceUrl": "https://media.dndbeyond.com/compendium-images/srd/5.2/SP_SRD_CC_v5.2.1.pdf"
+}
