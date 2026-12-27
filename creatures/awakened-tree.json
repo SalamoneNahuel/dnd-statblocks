@@ -1,0 +1,107 @@
+{
+  "id": "awakened-tree",
+  "name": "Árbol despertado",
+  "size": [
+    "Enorme"
+  ],
+  "subtitle": "Planta Enorme · Neutral",
+  "fixed": true,
+  "metrics": [
+    {
+      "label": "CA",
+      "formula": {
+        "base": 13
+      }
+    },
+    {
+      "label": "PG",
+      "formula": {
+        "base": 59
+      },
+      "note": "7d12 + 14"
+    },
+    {
+      "label": "Iniciativa",
+      "formula": {
+        "base": -2
+      },
+      "signed": true,
+      "note": "Pasiva 8"
+    }
+  ],
+  "speed": "20 pies",
+  "abilities": [
+    [
+      "FUE",
+      19,
+      4,
+      4
+    ],
+    [
+      "DES",
+      6,
+      -2,
+      -2
+    ],
+    [
+      "CON",
+      15,
+      2,
+      2
+    ],
+    [
+      "INT",
+      10,
+      0,
+      0
+    ],
+    [
+      "SAB",
+      10,
+      0,
+      0
+    ],
+    [
+      "CAR",
+      7,
+      -2,
+      -2
+    ]
+  ],
+  "details": [
+    [
+      "Resistencias",
+      "contundente, perforante"
+    ],
+    [
+      "Vulnerabilidades",
+      "fuego"
+    ],
+    [
+      "Sentidos",
+      "Percepción pasiva 10"
+    ],
+    [
+      "Idiomas",
+      "Común y otro idioma"
+    ],
+    [
+      "VD",
+      "2 (450 PX); Bonificador de Competencia +2"
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Golpe",
+          "text": "Ataque cuerpo a cuerpo +6, alcance 10 pies. Impacto: 13 (2d8 + 4) de daño contundente."
+        }
+      ]
+    }
+  ],
+  "variables": {},
+  "source": "SRD 5.2.1 (Awakened Tree); Manual de Monstruos (2025), p. 23",
+  "sourceUrl": "https://www.dndbeyond.com/srd"
+}
