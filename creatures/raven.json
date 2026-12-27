@@ -1,0 +1,112 @@
+{
+  "id": "raven",
+  "name": "Cuervo",
+  "size": [
+    "Diminuto"
+  ],
+  "subtitle": "Bestia Diminuto · Sin alineamiento",
+  "fixed": true,
+  "metrics": [
+    {
+      "label": "CA",
+      "formula": {
+        "base": 12
+      }
+    },
+    {
+      "label": "PG",
+      "formula": {
+        "base": 2
+      },
+      "note": "1d4"
+    },
+    {
+      "label": "Iniciativa",
+      "formula": {
+        "base": 2
+      },
+      "signed": true,
+      "note": "Pasiva 12"
+    }
+  ],
+  "speed": "10 pies; vuelo 50 pies",
+  "abilities": [
+    [
+      "FUE",
+      2,
+      -4,
+      -4
+    ],
+    [
+      "DES",
+      14,
+      2,
+      2
+    ],
+    [
+      "CON",
+      10,
+      0,
+      0
+    ],
+    [
+      "INT",
+      5,
+      -3,
+      -3
+    ],
+    [
+      "SAB",
+      13,
+      1,
+      1
+    ],
+    [
+      "CAR",
+      6,
+      -2,
+      -2
+    ]
+  ],
+  "details": [
+    [
+      "Habilidades",
+      "Percepción +3"
+    ],
+    [
+      "Sentidos",
+      "Percepción pasiva 13"
+    ],
+    [
+      "Idiomas",
+      "Ninguno"
+    ],
+    [
+      "VD",
+      "0 (10 PX); Bonificador de Competencia +2"
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Rasgos",
+      "items": [
+        {
+          "name": "Imitación",
+          "text": "El cuervo puede imitar sonidos sencillos que haya oído, como un susurro o un chirrido. Quien los oye puede descubrir que son imitaciones superando una prueba de Sabiduría (Perspicacia) CD 10."
+        }
+      ]
+    },
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Pico",
+          "text": "Ataque cuerpo a cuerpo +4, alcance 5 pies. Impacto: 1 de daño perforante."
+        }
+      ]
+    }
+  ],
+  "variables": {},
+  "source": "SRD 5.2.1 (Raven); Manual de Monstruos (2025), p. 368",
+  "sourceUrl": "https://www.dndbeyond.com/srd"
+}
