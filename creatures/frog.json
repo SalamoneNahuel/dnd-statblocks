@@ -1,0 +1,116 @@
+{
+  "id": "frog",
+  "name": "Rana",
+  "size": [
+    "Diminuto"
+  ],
+  "subtitle": "Bestia Diminuto · Sin alineamiento",
+  "fixed": true,
+  "metrics": [
+    {
+      "label": "CA",
+      "formula": {
+        "base": 11
+      }
+    },
+    {
+      "label": "PG",
+      "formula": {
+        "base": 1
+      },
+      "note": "1d4 - 1"
+    },
+    {
+      "label": "Iniciativa",
+      "formula": {
+        "base": 1
+      },
+      "signed": true,
+      "note": "Pasiva 11"
+    }
+  ],
+  "speed": "20 pies; nadar 20 pies",
+  "abilities": [
+    [
+      "FUE",
+      1,
+      -5,
+      -5
+    ],
+    [
+      "DES",
+      13,
+      1,
+      1
+    ],
+    [
+      "CON",
+      8,
+      -1,
+      -1
+    ],
+    [
+      "INT",
+      1,
+      -5,
+      -5
+    ],
+    [
+      "SAB",
+      8,
+      -1,
+      -1
+    ],
+    [
+      "CAR",
+      3,
+      -4,
+      -4
+    ]
+  ],
+  "details": [
+    [
+      "Habilidades",
+      "Percepción +1, Sigilo +3"
+    ],
+    [
+      "Sentidos",
+      "Visión en la oscuridad 30 pies; Percepción pasiva 11"
+    ],
+    [
+      "Idiomas",
+      "Ninguno"
+    ],
+    [
+      "VD",
+      "0 (10 PX); Bonificador de Competencia +2"
+    ]
+  ],
+  "sections": [
+    {
+      "title": "Rasgos",
+      "items": [
+        {
+          "name": "Anfibio",
+          "text": "La rana puede respirar aire y agua."
+        },
+        {
+          "name": "Salto sin carrera",
+          "text": "El salto de longitud de la rana es de hasta 10 pies y su salto de altura de hasta 5 pies, con o sin carrera previa."
+        }
+      ]
+    },
+    {
+      "title": "Acciones",
+      "items": [
+        {
+          "name": "Mordisco",
+          "text": "Ataque cuerpo a cuerpo +3, alcance 5 pies. Impacto: 1 de daño perforante."
+        }
+      ]
+    }
+  ],
+  "variables": {},
+  "source": "SRD 5.2.1 (Frog); Manual de Monstruos (2025), p. 354",
+  "sourceUrl": "https://www.dndbeyond.com/srd"
+}
